@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>register form</title>
+    </head>
+    <body>
+        <form >
+            <table>
+                <tr>
+                    <td>Name:</td>
+                    <td><input type="text" name="name" placeholder="Enter your name"></td>
+                </tr><br>
+                <tr>
+                    <td>Email:</td>
+                    <td><input type="email" name="email" placeholder="Enter your mail"></td>
+                </tr>
+                <tr>
+                    <td>Register number:</td>
+                    <td><input type="number" name="register number" placeholder="Enter your register number"></td>
+                </tr>
+                <tr>
+                    <td>Department:</td>
+                    <td><input type="text" name="Department">
+                        <select>
+                        <option>Select your option</option>
+                        <option>CSE</option>
+                        <option>IT</option>
+                        <option>AIML</option>
+                        <option>ECE</option>
+                    </select>
+                    </td>
+                    
+                </tr>
+            </table>
+            <input type="submit">
+        </form>
+        <a href="index.html">home</a>
+    </body>
+</html>
